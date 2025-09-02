@@ -1,3 +1,6 @@
+## *NOTICE - original addon by [wsmaxcy] is no longer on GitHub - this is my copy for archive - I am not the developer*
+
+
 # ProcDoc
 
 **ProcDoc** is a lightweight World of Warcraft (Turtle WoW / Vanilla) addon that shows pulsing visuals whenever your character gains an instant-cast or free-cast buff—like Clearcasting, Shadow Trance, Overpower, etc. It automatically detects procs and displays on-screen alerts in a fun and noticeable way.
@@ -143,3 +146,4 @@ You can experiment with these in the **`/procdoc`** panel. Changes are saved aut
 ## License
 
 Feel free to use, modify, or share **ProcDoc**. A mention or credit is welcome but not required. Enjoy your new proccing visuals!
+
